@@ -2,3 +2,5 @@
 .jpg binary
 *.jpeg binary
 *.gif binary
+*.docx binary
+*.pptx binary
